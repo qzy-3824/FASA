@@ -81,13 +81,3 @@ detection framework.
 The method is designed for remote-sensing oriented object detection and is
 evaluated on DOTA, HRSC2016, SSDD, and HRSID.
 
-## Citation
-
-```bibtex
-@article{ming2026fasa,
-  title   = {Fourier-guided Autoregressive Orientation Learning with Structural Attention for Weakly Supervised Oriented Object Detection},
-  author  = {Ming, Qi and Qu, Zhiyu and Huang, Zhanchao and Guo, Yufei and Zhao, Xudong and Pizurica, Aleksandra},
-  journal = {IEEE Transactions on Geoscience and Remote Sensing},
-  year    = {2026}
-}
-```
